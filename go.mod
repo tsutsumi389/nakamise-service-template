@@ -5,8 +5,8 @@ go 1.27.0
 require (
 	connectrpc.com/connect v1.21.1
 	github.com/jackc/pgx/v5 v5.14.1
-	github.com/tsutsumi389/nakamise-contracts v0.0.0-20261227041442-50c5e4e9dbcf
-	github.com/tsutsumi389/nakamise-service-kit v0.0.0-20261227041531-fc2880df78a6
+	github.com/tsutsumi389/nakamise-contracts v0.0.0-20261227055920-2759fcf4ecca
+	github.com/tsutsumi389/nakamise-service-kit v0.0.0-20261227122112-33c15065ab0d
 	google.golang.org/protobuf v1.36.12
 )
 
@@ -17,6 +17,7 @@ require (
 	github.com/cenkalti/backoff/v7 v7.0.3 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/coreos/go-oidc/v3 v3.22.0 // indirect
+	github.com/exaring/otelpgx v0.14.0 // indirect
 	github.com/go-jose/go-jose/v4 v4.1.8 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
