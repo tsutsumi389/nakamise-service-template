@@ -30,6 +30,7 @@ make check
 - 業務データの変更、イベントの送信（`Outbox.Add`）、操作の記録（`audit.Record`）は、同じトランザクションで行います。
 - イベントは2回届くことも、順番が前後することもあります。どちらでも結果が変わらないように書きます。
 - 呼び出し元に見せるエラーは `connect.NewError` で返します。それ以外のエラーは、共通部品がログに残し、中身を隠して返します。
+- 他のサービスだけが使うAPIは、`authn.RequireService(ctx, "order")` のように、使うサービスの名前で絞ります。個人情報を返す店舗向けのAPIは、運営も通す `RequireShop` ではなく `RequireSeller` を使います。
 - 起動、認証、イベント、他のサービスの呼び出しは [nakamise-service-kit](https://github.com/tsutsumi389/nakamise-service-kit) を使い、ここで作り直しません。
 - コメント、エラーの文、コミットの文は日本語で書きます。
 
